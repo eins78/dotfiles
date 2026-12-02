@@ -6,6 +6,8 @@
 
 You can clone the repository wherever you want. (I like to keep it in `~/Projects/dotfiles`, with `~/dotfiles` as a symlink.) The bootstrapper script will pull in the latest version and copy the files to your home folder.
 
+**Not deployed:** `bootstrap.sh` copies every file except these into your home folder. `reference/` holds files kept for reference only, such as `reference/claude/CLAUDE.md`, an early version of `~/.claude/CLAUDE.md`; the live file is edited by hand and by `apply-base-config.sh`, and a deploy would overwrite it. `docs/` holds notes about this repo, `init/` the Terminal profiles to import by hand.
+
 ```bash
 cd ; git clone https://github.com/KTE/dotfiles.git .dotfiles && cd .dotfiles && source bootstrap.sh
 ```
